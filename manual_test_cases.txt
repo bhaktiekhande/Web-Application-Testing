@@ -1,0 +1,17 @@
+
+TEST CASES - WEB APPLICATION TESTING
+
+TC01: Verify page loads successfully
+Expected: Registration page loads without error
+
+TC02: Verify user registration with valid inputs
+Expected: User data displayed in list
+
+TC03: Verify empty input validation
+Expected: Application should not crash
+
+TC04: Verify multiple user registrations
+Expected: All users displayed correctly
+
+TC05: Regression Test
+Expected: Previously working features remain unaffected
